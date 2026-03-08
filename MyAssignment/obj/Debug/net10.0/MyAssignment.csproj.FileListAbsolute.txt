@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\bin\Debug\net10.0\MyAssignment.exe
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\bin\Debug\net10.0\MyAssignment.deps.json
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\bin\Debug\net10.0\MyAssignment.runtimeconfig.json
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\bin\Debug\net10.0\MyAssignment.dll
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\bin\Debug\net10.0\MyAssignment.pdb
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.AssemblyInfo.cs
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.dll
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\refint\MyAssignment.dll
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.pdb
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\MyAssignment.genruntimeconfig.cache
+C:\Users\HP\Desktop\cse 210\cse210-assignment\MyAssignment\obj\Debug\net10.0\ref\MyAssignment.dll
